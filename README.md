@@ -1,4 +1,4 @@
-# Interactive Dashboard for Identifying Underlying Patterns Related to Shark Attacks in Australia
+# Shark-Attack-Analysis-Interactive-Dashboard
 
 ## Objective
 Develop an interactive dashboard to analyze and visualize spatio-temporal patterns of shark attacks in Australia, supporting data-driven insights for tourism and public safety.
